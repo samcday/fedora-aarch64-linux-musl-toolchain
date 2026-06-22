@@ -1,0 +1,5 @@
+result/
+result-f*/
+*.rpm
+*.tar.xz
+*.tar.gz
